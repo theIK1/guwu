@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; frame-src 'none'; worker-src 'self'; base-uri 'none'; form-action 'none'; connect-src 'self'; manifest-src 'self'">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="制作吧唧、立牌、挂件、小卡、贴纸和色纸效果图。可离线编辑，图片在本机处理。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="谷物工坊">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="icon" href="./icon-192.png">
+<title>谷物工坊</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="mobile.css"></head><body>
+<header><button id="studioMenu" aria-label="安装、离线与版本"><span class="logo"><svg viewBox="0 0 40 40"><rect x="1" y="1" width="38" height="38" rx="13" fill="#7954ed"/><circle cx="19" cy="21" r="12.5" fill="#bfafff" stroke="white" stroke-width="2"/><path d="m16 12 5 4 6 .2-3 6 1 6-6-2-6 3 .3-6-5-5 6-1z" fill="#ffe070" stroke="#6346b2" stroke-linejoin="round"/><path d="M29 4Q30 11 36 11Q30 12 29 18Q28 12 22 11Q28 11 29 4" fill="white"/></svg></span><span class="brand"><b>谷物工坊</b><span id="netStatus" role="status">准备离线资源</span></span><svg class="chev" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-linecap="round" stroke-width="2"/></svg></button>
+<button id="drafts" class="flat" aria-label="草稿箱" data-icon="folder"></button><button class="main" id="export" data-icon="export">导出</button></header>
+<main>
+<section id="stage">
+<canvas id="preview" aria-label="周边效果预览"></canvas><div id="busy">正在打开画布…</div>
+<button class="ghost tag" id="spec" data-icon="info"></button>
+<button class="ghost round" id="expand" aria-label="全屏预览" data-icon="expand"></button>
+<button id="turnOver" class="ghost" hidden></button><div class="floating"><button id="import" data-icon="image">导入图片</button><div class="pair"><button id="undo" data-icon="undo" aria-label="撤销"></button><i></i><button id="redo" data-icon="redo" aria-label="重做"></button></div></div>
+</section>
+<section id="panel"><div id="types"></div><nav id="tabs"></nav><div id="controls"></div></section>
+</main>
+<input id="layerFile" type="file" accept="image/*" hidden><input type="file" accept="image/*" id="file" hidden>
+<div id="veil" hidden><article><div class="heading"><strong id="title"></strong><button id="close" data-icon="close" aria-label="关闭"></button></div><div id="content"></div></article></div>
+<input type="file" id="backupFile" accept=".json,application/json" hidden>
+<div id="notice" role="status"></div>
+<script src="render.js"></script><script src="plus.js"></script><script src="app.js"></script><script src="studio.js"></script></body></html>

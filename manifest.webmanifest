@@ -1,0 +1,37 @@
+{
+  "id": "./",
+  "name": "谷物工坊",
+  "short_name": "谷物工坊",
+  "lang": "zh-CN",
+  "description": "自制周边效果图，支持精细抠图、异形模板、工艺预览与草稿备份。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f3ff",
+  "theme_color": "#ffffff",
+  "categories": [
+    "graphics",
+    "photo",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
